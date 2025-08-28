@@ -1,0 +1,3 @@
+植物名称	植物图片名称
+西瓜皮椒草	plant-care0210.jpg
+茉莉-阿拉伯茉莉	plant-care0260.jpg
